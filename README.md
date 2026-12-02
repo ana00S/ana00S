@@ -1,4 +1,6 @@
-![Header](./github-header-banner (1).png)
+<div align="center">
+  <img src="./github-header-banner%20(1).png" width="100%" />
+</div>
 
 ---
 

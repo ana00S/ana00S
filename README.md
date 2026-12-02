@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:a855f7&height=180&section=header&text=Olá,%20eu%20sou%20a%20Ana%20Clara!&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
-</div>
+![Header](./your-header-image-name.png)
 
 ---
 
@@ -41,10 +39,4 @@
   <a href="mailto:anaclaracarcam@gmail.com">
     <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:6366f1&height=100&section=footer" width="100%" />
 </div>

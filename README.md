@@ -4,7 +4,7 @@
 
 ---
 
-### 🚀 Sobre mim
+### 😺 Sobre mim
 
 - 💻 Desenvolvedora Back-end com foco em **Java (Spring Boot)**.
 - 🎓 Graduanda em **Sistemas e Mídias Digitais** na UFC e formada em **Análise e Desenvolvimento de Sistemas** pela Unifanor Wyden.
